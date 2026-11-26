@@ -1,0 +1,51 @@
+name: airborne
+description: "Taking Flutter code push to new heights with Shorebird."
+publish_to: 'none'
+
+# Versionning : voir VERSIONING.md (inspiré de Nicolas Hachet).
+# Format : MAJEUR.MINEUR.REVISION[-etat]+BUILD_NUMBER
+version: 0.1.0-dev+2
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Gestion d'état
+  flutter_riverpod: ^3.5.0
+  riverpod_annotation: ^4.0.8
+
+  # Navigation
+  go_router: ^18.1.4
+
+  # HTTP
+  dio: ^5.11.1
+
+  # Data classes immutables + sérialisation JSON
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Lints Riverpod (custom_lint + riverpod_lint) : volontairement omis
+  # pour l'instant. La dernière version stable de custom_lint (0.8.1,
+  # publiée il y a 14 mois) est encore sur analyzer ^8.0.0 et bloque la
+  # résolution contre build_runner >= 2.16.2 (analyzer ^14.3.0).
+  # À réintégrer dès qu'une version compatible est publiée.
+
+  # Code generation
+  build_runner: ^2.17.1
+  riverpod_generator: ^4.0.10
+  freezed: ^4.0.3
+  json_serializable: ^6.15.2
+
+flutter:
+  uses-material-design: true
