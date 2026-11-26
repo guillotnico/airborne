@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
+import '../../core/ui/widgets/error_message_view.dart';
 import '../../features/home/presentation/screens/home_screen.dart';
 import 'routes.dart';
 
@@ -21,8 +21,8 @@ GoRouter appRouter(Ref ref) {
       ),
     ],
     errorBuilder: (context, state) => Scaffold(
-      body: Center(
-        child: Text('Page introuvable : ${state.uri}'),
+      body: ErrorMessageView(
+        message: 'Page introuvable : ${state.uri}',
       ),
     ),
   );

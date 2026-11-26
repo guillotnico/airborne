@@ -4,7 +4,7 @@ publish_to: 'none'
 
 # Versionning : voir VERSIONING.md (inspiré de Nicolas Hachet).
 # Format : MAJEUR.MINEUR.REVISION[-etat]+BUILD_NUMBER
-version: 0.1.0-dev+2
+version: 0.1.1-dev+3
 
 environment:
   sdk: ^3.13.7
